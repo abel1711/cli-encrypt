@@ -43,8 +43,8 @@ Una herramienta de línea de comandos simple: corrés `node index.js`, elegís s
 
 ```bash
 # 1. Cloná el repositorio
-git clone <url-del-repo>
-cd encryp-api-key
+git clone https://github.com/abel1711/cli-encrypt.git
+cd cli-encrypt
 
 # 2. Instalá las dependencias
 npm install
